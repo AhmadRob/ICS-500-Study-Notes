@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="484.56pt" height="146.16pt" viewBox="0 0 484.56 146.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-31T00:39:07.046130</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 146.16 
+L 484.56 146.16 
+L 484.56 0 
+L 0 0 
+L 0 146.16 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 138.96 
+L 93.204545 138.96 
+L 93.204545 29.540332 
+L 7.2 29.540332 
+L 7.2 138.96 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_1">
+    <path d="M 32.284659 72.356724 
+L 32.284659 43.812463 
+" clip-path="url(#p44fb93fb0e)" style="fill: none; stroke: #0a0a0a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 68.119886 129.445246 
+L 68.119886 100.900985 
+" clip-path="url(#p44fb93fb0e)" style="fill: none; stroke: #0a0a0a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.2 138.96 
+L 93.204545 138.96 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m07cb926df5" d="M 0 2.345208 
+C 0.621956 2.345208 1.218523 2.098102 1.658312 1.658312 
+C 2.098102 1.218523 2.345208 0.621956 2.345208 0 
+C 2.345208 -0.621956 2.098102 -1.218523 1.658312 -1.658312 
+C 1.218523 -2.098102 0.621956 -2.345208 0 -2.345208 
+C -0.621956 -2.345208 -1.218523 -2.098102 -1.658312 -1.658312 
+C -2.098102 -1.218523 -2.345208 -0.621956 -2.345208 0 
+C -2.345208 0.621956 -2.098102 1.218523 -1.658312 1.658312 
+C -1.218523 2.098102 -0.621956 2.345208 0 2.345208 
+z
+" style="stroke: #ffffff"/>
+    </defs>
+    <g clip-path="url(#p44fb93fb0e)">
+     <use xlink:href="#m07cb926df5" x="32.284659" y="58.084593" style="fill: #0a0a0a; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="32.284659" y="40.006561" transform="rotate(-0 32.284659 40.006561)">A</text>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p44fb93fb0e)">
+     <use xlink:href="#m07cb926df5" x="68.119886" y="115.173116" style="fill: #0a0a0a; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="68.119886" y="97.095084" transform="rotate(-0 68.119886 97.095084)">B</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Inter'" transform="translate(7.2 14.465625)">No overlap:</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Inter'" transform="translate(7.2 23.540332)">A &gt; B</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 123.784545 138.96 
+L 209.789091 138.96 
+L 209.789091 29.540332 
+L 123.784545 29.540332 
+L 123.784545 138.96 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_3">
+    <path d="M 148.869205 86.628854 
+L 148.869205 48.56984 
+" clip-path="url(#pd60b1f4421)" style="fill: none; stroke: #0a0a0a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 184.704432 96.143608 
+L 184.704432 58.084593 
+" clip-path="url(#pd60b1f4421)" style="fill: none; stroke: #0a0a0a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 123.784545 138.96 
+L 209.789091 138.96 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#pd60b1f4421)">
+     <use xlink:href="#m07cb926df5" x="148.869205" y="67.599347" style="fill: #0a0a0a; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="148.869205" y="44.763938" transform="rotate(-0 148.869205 44.763938)">A</text>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#pd60b1f4421)">
+     <use xlink:href="#m07cb926df5" x="184.704432" y="77.114101" style="fill: #0a0a0a; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="184.704432" y="54.278692" transform="rotate(-0 184.704432 54.278692)">B</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Inter'" transform="translate(123.784545 14.465625)">Overlap, each mean</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Inter'" transform="translate(123.784545 23.540332)">inside other CI: similar</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 240.369091 138.96 
+L 326.373636 138.96 
+L 326.373636 29.540332 
+L 240.369091 29.540332 
+L 240.369091 138.96 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="line2d_5">
+    <path d="M 265.45375 86.628854 
+L 265.45375 58.084593 
+" clip-path="url(#p4399fddcd2)" style="fill: none; stroke: #0a0a0a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 301.288977 110.415739 
+L 301.288977 79.968527 
+" clip-path="url(#p4399fddcd2)" style="fill: none; stroke: #0a0a0a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 240.369091 138.96 
+L 326.373636 138.96 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p4399fddcd2)">
+     <use xlink:href="#m07cb926df5" x="265.45375" y="72.356724" style="fill: #0a0a0a; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="265.45375" y="54.278692" transform="rotate(-0 265.45375 54.278692)">A</text>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p4399fddcd2)">
+     <use xlink:href="#m07cb926df5" x="301.288977" y="95.192133" style="fill: #0a0a0a; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="301.288977" y="76.162625" transform="rotate(-0 301.288977 76.162625)">B</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Inter'" transform="translate(240.369091 14.465625)">Overlap, means outside</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Inter'" transform="translate(240.369091 23.540332)">other CI: do a t-test</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_8">
+    <path d="M 356.953636 138.96 
+L 477.36 138.96 
+L 477.36 29.540332 
+L 356.953636 29.540332 
+L 356.953636 138.96 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 356.953636 94.918584 
+L 477.36 94.918584 
+L 477.36 88.626953 
+L 356.953636 88.626953 
+z
+" clip-path="url(#p6e226bcb79)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="m26fb1e3016" d="M 0 0 
+L -3.5 0 
+" style="stroke: #555555; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m26fb1e3016" x="356.953636" y="125.282542" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: end; fill: #555555" x="349.953636" y="129.641917" transform="rotate(-0 349.953636 129.641917)">0.2</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m26fb1e3016" x="356.953636" y="97.927625" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: end; fill: #555555" x="349.953636" y="102.287" transform="rotate(-0 349.953636 102.287)">0.3</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m26fb1e3016" x="356.953636" y="70.572708" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: end; fill: #555555" x="349.953636" y="74.932083" transform="rotate(-0 349.953636 74.932083)">0.4</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m26fb1e3016" x="356.953636" y="43.217791" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: end; fill: #555555" x="349.953636" y="47.577166" transform="rotate(-0 349.953636 47.577166)">0.5</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 392.072159 126.103189 
+L 392.072159 88.626953 
+" clip-path="url(#p6e226bcb79)" style="fill: none; stroke: #0a0a0a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 442.241477 94.918584 
+L 442.241477 45.679733 
+" clip-path="url(#p6e226bcb79)" style="fill: none; stroke: #0a0a0a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 356.953636 138.96 
+L 356.953636 29.540332 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 356.953636 138.96 
+L 477.36 138.96 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p6e226bcb79)">
+     <use xlink:href="#m07cb926df5" x="392.072159" y="107.310361" style="fill: #0a0a0a; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="392.072159" y="77.684986" transform="rotate(-0 392.072159 77.684986)">A</text>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p6e226bcb79)">
+     <use xlink:href="#m07cb926df5" x="442.241477" y="70.271803" style="fill: #0a0a0a; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="442.241477" y="34.737766" transform="rotate(-0 442.241477 34.737766)">B</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.5px; font-family: 'Inter'; text-anchor: middle" x="417.156818" y="94.274045" transform="rotate(-0 417.156818 94.274045)">overlap</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Inter'; text-anchor: start" x="356.953636" y="23.540332" transform="rotate(-0 356.953636 23.540332)">Slide data (90% CIs)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p44fb93fb0e">
+   <rect x="7.2" y="29.540332" width="86.004545" height="109.419668"/>
+  </clipPath>
+  <clipPath id="pd60b1f4421">
+   <rect x="123.784545" y="29.540332" width="86.004545" height="109.419668"/>
+  </clipPath>
+  <clipPath id="p4399fddcd2">
+   <rect x="240.369091" y="29.540332" width="86.004545" height="109.419668"/>
+  </clipPath>
+  <clipPath id="p6e226bcb79">
+   <rect x="356.953636" y="29.540332" width="120.406364" height="109.419668"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="500.316687pt" height="178.737203pt" viewBox="0 0 500.316687 178.737203" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-31T00:39:05.933688</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 178.737203 
+L 500.316687 178.737203 
+L 500.316687 0 
+L 0 0 
+L 0 178.737203 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.278344 135.470352 
+L 245.298344 135.470352 
+L 245.298344 22.8875 
+L 22.278344 22.8875 
+L 22.278344 135.470352 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 32.415616 135.470352 
+L 76.145028 135.470352 
+L 76.145028 75.050394 
+L 32.415616 75.050394 
+z
+" clip-path="url(#p8de281d76d)" style="fill: #d9d9d9; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 111.923638 135.470352 
+L 155.65305 135.470352 
+L 155.65305 84.568089 
+L 111.923638 84.568089 
+z
+" clip-path="url(#p8de281d76d)" style="fill: #0a0a0a; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 191.431659 135.470352 
+L 235.161071 135.470352 
+L 235.161071 36.652235 
+L 191.431659 36.652235 
+z
+" clip-path="url(#p8de281d76d)" style="fill: #d9d9d9; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m84b7352336" d="M 0 0 
+L 0 3.5 
+" style="stroke: #555555; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m84b7352336" x="54.280322" y="135.470352" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="54.280322" y="151.189102" transform="rotate(-0 54.280322 151.189102)">Sys 1</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m84b7352336" x="133.788344" y="135.470352" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="133.788344" y="151.189102" transform="rotate(-0 133.788344 151.189102)">Sys 2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m84b7352336" x="213.296365" y="135.470352" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="213.296365" y="151.189102" transform="rotate(-0 213.296365 151.189102)">Sys 3</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_6">
+    <path d="M 22.278344 135.470352 
+L 22.278344 22.8875 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 22.278344 135.470352 
+L 245.298344 135.470352 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="54.280322" y="73.27277" transform="rotate(-0 54.280322 73.27277)">40,787</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="133.788344" y="82.790465" transform="rotate(-0 133.788344 82.790465)">34,362</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="213.296365" y="34.874611" transform="rotate(-0 213.296365 34.874611)">66,708</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Inter'; text-anchor: start" x="22.278344" y="16.8875" transform="rotate(-0 22.278344 16.8875)">Total execution time (lower = faster)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 255.018344 135.470352 
+L 478.038344 135.470352 
+L 478.038344 22.8875 
+L 255.018344 22.8875 
+L 255.018344 135.470352 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 265.155616 135.470352 
+L 308.885028 135.470352 
+L 308.885028 37.57222 
+L 265.155616 37.57222 
+z
+" clip-path="url(#pce0cd1da82)" style="fill: #d9d9d9; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 344.663638 135.470352 
+L 388.39305 135.470352 
+L 388.39305 51.277958 
+L 344.663638 51.277958 
+z
+" clip-path="url(#pce0cd1da82)" style="fill: #d9d9d9; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 424.171659 135.470352 
+L 467.901071 135.470352 
+L 467.901071 52.25694 
+L 424.171659 52.25694 
+z
+" clip-path="url(#pce0cd1da82)" style="fill: #0a0a0a; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m84b7352336" x="287.020322" y="135.470352" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="287.020322" y="151.189102" transform="rotate(-0 287.020322 151.189102)">Sys 1</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m84b7352336" x="366.528344" y="135.470352" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="366.528344" y="151.189102" transform="rotate(-0 366.528344 151.189102)">Sys 2</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m84b7352336" x="446.036365" y="135.470352" style="fill: #555555; stroke: #555555; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="446.036365" y="151.189102" transform="rotate(-0 446.036365 151.189102)">Sys 3</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_12">
+    <path d="M 255.018344 135.470352 
+L 255.018344 22.8875 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 255.018344 135.470352 
+L 478.038344 135.470352 
+" style="fill: none; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="287.020322" y="35.614257" transform="rotate(-0 287.020322 35.614257)">1.00</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="366.528344" y="49.319996" transform="rotate(-0 366.528344 49.319996)">0.86</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="446.036365" y="50.298977" transform="rotate(-0 446.036365 50.298977)">0.85</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Inter'; text-anchor: start" x="255.018344" y="16.8875" transform="rotate(-0 255.018344 16.8875)">Geometric mean, normalized to Sys 1</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 7.6px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="250.158344" y="169.704" transform="rotate(-0 250.158344 169.704)">Dark bar = the system each summary calls "best". They disagree: Sys 3 has the lowest geometric mean but by far the largest total time.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8de281d76d">
+   <rect x="22.278344" y="22.8875" width="223.02" height="112.582852"/>
+  </clipPath>
+  <clipPath id="pce0cd1da82">
+   <rect x="255.018344" y="22.8875" width="223.02" height="112.582852"/>
+  </clipPath>
+ </defs>
+</svg>
