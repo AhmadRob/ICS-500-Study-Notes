@@ -1,5 +1,7 @@
 # ICS 500 · Research Methods & Experiments Design — Study Notes
 
+> **Outdated.** The new guide is [Research.guide](https://ahmadrob.github.io/research-guide/) (repo [research-guide](https://github.com/AhmadRob/research-guide)): all modules 1–9, the solved midterm, practice and a glossary.
+
 Study notes for **ICS 500 (Research Methods & Experiments Design)** at **KFUPM**, taught by **Dr. Moataz Ahmed**.
 They cover Modules 1–5 of the course slides (RM&ED-01 to RM&ED-05).
 
